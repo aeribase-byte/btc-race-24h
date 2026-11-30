@@ -1,4 +1,8 @@
-# cbBTC 24h race bot
+# btc-race-24h
+
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/aeribase-byte/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/aeribase-byte/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 A Python 3.13 bot for the make.fun competition
 `btc-race-24h-20261130-0200` ("Race a BTC trading bot live for 24 hours").
@@ -34,7 +38,7 @@ same bars give byte-identical orders.
 - `LICENSE` — MIT.
 - `.makefun/owner.json` — the entrant's wallet claim.
 
-## Run locally
+## Run it
 
 ```sh
 python3 main.py   # reads hello/batches on stdin, replies on stdout
@@ -55,3 +59,7 @@ node cli/makefun.mjs grade-local --kit <kit-dir> --bot . --driver process
   max drawdown 1.48%
 
 See `VERIFY-24H.md` (kept outside this repo) for the full backtest log.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
